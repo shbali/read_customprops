@@ -1,0 +1,14 @@
+name: 'Echo Input Variable'
+description: 'A simple GitHub Action that echoes an input variable.'
+author: "Your Name"
+
+inputs:
+  customprop:
+    description: 'Custom property to echo.'
+    required: true
+
+runs:
+  using: 'composite'
+  steps:
+    - name: Echo input variable
+      run: echo "${{ inputs.customprop }}"
